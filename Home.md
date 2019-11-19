@@ -2,7 +2,7 @@ Welcome to the RLInvestigation wiki!
 
 Future outlines.
 Now that the basic idea is working of the agent, I recommend to investigate the following:
-- Substitute sinoid with actual trading data
+- Substitute sinoid with a noisy function
 - Importance of layers and nodes with test scripts
 - Adding additional mathematical functions to enlarge possible actions
 - Implement a feature such that the agent can decide how many stocks it sells/buys
